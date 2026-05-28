@@ -1,1 +1,1 @@
-# SC_302_Documentacion_MN_Jeremy-Briceno
+# SC_302_Documentacion_MN_Jeremy-BricenoEsta es mi primera práctica con GitHub.
